@@ -1,0 +1,9 @@
+# Ignore database files
+data/
+*.db
+*.log
+# Ignore target folder (the build output)
+target/
+# Ignore IDE settings
+.idea/
+.mvn/
